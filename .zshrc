@@ -19,6 +19,7 @@ setopt correct
 setopt extended_glob
 setopt extended_history
 setopt hist_ignore_all_dups
+setopt hist_ignore_space
 setopt list_types
 setopt long_list_jobs
 #setopt magic_equal_subst
