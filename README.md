@@ -2,6 +2,12 @@
 
 [mise](https://mise.jdx.dev/)
 
+## セットアップ
+
 ```bash
-mise dotfiles apply
+curl -fsSL https://mise.run | sh
+~/.local/bin/mise dotfiles apply
+exec zsh
+mise bootstrap packages apply
+mise install
 ```
