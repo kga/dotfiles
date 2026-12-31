@@ -14,9 +14,9 @@ export HOMEBREW_PREFIX=/opt/homebrew
 
 typeset -U path
 path=(
+    $HOME/.local/share/mise/shims
     $HOMEBREW_PREFIX/bin
     $HOMEBREW_PREFIX/sbin
-    $HOME/.local/share/mise/shims
     /usr/local/bin
     /usr/local/sbin
     /usr/sbin
