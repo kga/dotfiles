@@ -1,2 +1,4 @@
-source "$HOMEBREW_PREFIX/share/google-cloud-sdk/path.zsh.inc"
-source "$HOMEBREW_PREFIX/share/google-cloud-sdk/completion.zsh.inc"
+for gcloud_inc in "$HOMEBREW_PREFIX"/share/google-cloud-sdk/{path,completion}.zsh.inc; do
+    [[ -f "$gcloud_inc" ]] && source "$gcloud_inc"
+done
+unset gcloud_inc

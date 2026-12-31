@@ -13,7 +13,6 @@
     followTags = true
 [fetch]
     prune = true
-    pruneTags = true
     all = true
 [alias]
     st  = status --branch --short
@@ -25,7 +24,6 @@
     ap  = add -p
     br  = branch
     co  = checkout
-    com = checkout master
     df  = diff
     dc  = diff --cached
     pr  = pull --rebase
@@ -35,7 +33,7 @@
     pus  = push
     puh  = push
     vim  = !git ls-files | fzf | xargs -o code
-    delete-merged = !git branch --merged | grep -v -e \\* -e master -e devel -e main | xargs -I % git branch -d %
+    delete-merged = !git branch --merged | grep -vE '^[*+]|^ *(main|master|devel|develop)$' | xargs -n 1 git branch -d
     sc = switch -c
 [color]
     ui = auto
