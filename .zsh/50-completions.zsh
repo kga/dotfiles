@@ -1,3 +1,4 @@
+source <(mise completion zsh)
 source <(gh completion -s zsh)
 source <(gibo completion zsh)
 source <(starship completions zsh)

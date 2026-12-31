@@ -16,8 +16,6 @@
 "mackerelio/mackerel-agent"  = "https://github.com/mackerelio/homebrew-mackerel-agent.git"
 
 [bootstrap.packages]
-"brew:mise"      = "latest"
-
 "brew:git"       = "latest"
 "brew:tig"       = "latest"
 
