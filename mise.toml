@@ -26,4 +26,6 @@
 "brew:docker-buildx"   = "latest"
 "brew:docker-compose"  = "latest"
 
+"brew-cask:gcloud-cli" = "latest"
+
 "brew:mackerelio/mackerel-agent/mackerel-agent" = "latest"
