@@ -25,6 +25,7 @@
 "brew:docker"          = "latest"
 "brew:docker-buildx"   = "latest"
 "brew:docker-compose"  = "latest"
+"brew:docker-credential-helper" = "latest"
 
 "brew-cask:gcloud-cli" = "latest"
 
