@@ -67,7 +67,8 @@ alias -g G='| grep'
 
 REPORTTIME=10
 
+eval "$(mise activate zsh)"
+
 for f (~/.zsh/**/*.zsh) source "${f}"
 
 eval "$(starship init zsh)"
-eval "$(mise activate zsh)"

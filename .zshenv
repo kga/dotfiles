@@ -16,6 +16,7 @@ typeset -U path
 path=(
     $HOMEBREW_PREFIX/bin
     $HOMEBREW_PREFIX/sbin
+    $HOME/.local/share/mise/shims
     /usr/local/bin
     /usr/local/sbin
     /usr/sbin
