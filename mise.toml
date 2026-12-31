@@ -7,7 +7,7 @@
 "~/.gitignore"            = { source = ".gitignore" }
 "~/.tigrc"                = { source = ".tigrc" }
 "~/.config/starship.toml" = { source = ".config/starship.toml" }
-"~/.config/mise/conf.d/shared.toml" = { source = ".config/mise/config.toml" }
+"~/.config/mise/conf.d/shared.toml" = { source = ".config/mise/conf.d/shared.toml" }
 
 [bootstrap.brew.taps]
 "hashicorp/tap"              = "https://github.com/hashicorp/homebrew-tap.git"
