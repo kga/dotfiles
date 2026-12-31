@@ -1,0 +1,13 @@
+[tools]
+awscli = "latest"
+fzf = "latest"
+gh = "latest"
+ghq = "latest"
+"github:mackerelio/mkr" = "latest"
+"github:simonwhitaker/gibo" = "latest"
+go = "latest"
+jq = "latest"
+neovim = "latest"
+pinact = "latest"
+starship = "latest"
+terraform = "1.17"
