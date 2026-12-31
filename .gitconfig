@@ -3,7 +3,6 @@
     email = watrty@gmail.com
 [core]
     excludesfile = ~/.gitignore
-    editor = vim -u NONE -i NONE -N -c 'syntax on'
 [diff]
     algorithm = histogram
     colorMoved = plain
