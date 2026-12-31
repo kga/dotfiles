@@ -66,6 +66,17 @@ checksum_source = "mise-versions"
 url = "https://github.com/simonwhitaker/gibo/releases/download/v3.0.23/gibo_Darwin_arm64.tar.gz"
 url_api = "https://api.github.com/repos/simonwhitaker/gibo/releases/assets/668170219"
 
+[[tools."github:x-motemen/blogsync"]]
+version = "0.21.1"
+backend = "github:x-motemen/blogsync"
+specifiers = ["latest"]
+
+[tools."github:x-motemen/blogsync"."platforms.macos-arm64"]
+checksum = "sha256:26ac5c24b145ec7ddd749a9f4a279b0ff347eca607288f34d21260e8da4dfbbe"
+url = "https://github.com/x-motemen/blogsync/releases/download/v0.21.1/blogsync_v0.21.1_darwin_arm64.zip"
+url_api = "https://api.github.com/repos/x-motemen/blogsync/releases/assets/397665265"
+provenance = "github-attestations"
+
 [[tools.go]]
 version = "1.27.5"
 backend = "core:go"
