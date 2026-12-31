@@ -16,7 +16,6 @@
 [bootstrap.packages]
 "brew:starship"  = "latest"
 "brew:mise"      = "latest"
-"brew:wget"      = "latest"
 
 "brew:git"       = "latest"
 "brew:gh"        = "latest"
@@ -41,4 +40,3 @@
 "brew:mackerelio/mackerel-agent/mackerel-agent" = "latest"
 "brew:mackerelio/mackerel-agent/mkr"            = "latest"
 
-"brew:xcodegen"   = "latest"
