@@ -48,6 +48,10 @@
     helper = osxkeychain
 [pull]
     rebase = merges
+[rebase]
+    autoSquash = true
+[merge]
+    conflictStyle = zdiff3
 [init]
     defaultBranch = main
 [include]
