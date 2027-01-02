@@ -46,6 +46,12 @@
     commitencoding = utf-8
 [credential]
     helper = osxkeychain
+[credential "https://github.com"]
+    helper =
+    helper = !gh auth git-credential
+[credential "https://gist.github.com"]
+    helper =
+    helper = !gh auth git-credential
 [pull]
     rebase = merges
 [rebase]
