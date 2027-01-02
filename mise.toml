@@ -9,6 +9,7 @@
 "~/.npmrc"                = { source = ".npmrc" }
 "~/.config/starship.toml" = { source = ".config/starship.toml" }
 "~/.config/uv/uv.toml"    = { source = ".config/uv/uv.toml" }
+"~/.config/rex/init.lua"  = { source = ".config/rex/init.lua" }
 "~/.config/mise/conf.d/shared.toml" = { source = ".config/mise/conf.d/shared.toml" }
 "~/.config/mise/config.dotfiles.toml" = { source = ".config/mise/config.dotfiles.toml" }
 "~/.config/mise/mise.dotfiles.lock" = { source = ".config/mise/mise.dotfiles.lock" }
